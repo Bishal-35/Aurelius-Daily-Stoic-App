@@ -1,50 +1,60 @@
-# Welcome to your Expo app 👋
+# Aurelius
+> **Your Daily Dose of Wisdom**
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**A minimalist wisdom generator that delivers daily inspiration directly to your notification tray.**
 
-## Get started
+**Aurelius** is designed to build a habit of reflection in a distracted world. It fetches profound quotes from an external API, displays them in a distraction-free "Zen" interface with moody backgrounds, and allows users to schedule a daily notification at their preferred time to ensure consistent practice.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## Key Features
 
-2. Start the app
+* **Custom Daily Reminders:** Users can set a specific time (e.g., 8:30 AM) for their daily quote using a native Time Picker.
+* **Dynamic Backgrounds:** The app cycles through a curated list of high-quality, moody "Stoic" wallpapers (mountains, fog, forests) on every refresh.
+* **API Integration:** Fetches fresh wisdom dynamically from the `dummyjson` Quotes API.
+* **Zen UI:** A clean interface with distinct iconography (Greek Pillar, Bells) and transparent controls.
+* **Offline Mode:** Includes fallback quotes so the app provides wisdom even without an internet connection.
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## Screenshots
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+| **Daily Wisdom** |  **Time Picker** |
+|:---:|:---:|
+| <img src="./assets/screenshot1.png" width="200" />   <img src="./assets/screenshot2.png" width="200" /> | <img src="./assets/screenshot3.png" width="200" /> |
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+---
 
-## Get a fresh project
+## Tech Stack
 
-When you're ready, run:
+This project was built using the **Expo** framework for rapid cross-platform development.
 
-```bash
-npm run reset-project
-```
+* **Framework:** [React Native](https://reactnative.dev/) (Expo SDK)
+* **Notifications:** `expo-notifications` (Local scheduling logic)
+* **Time Picker:** `@react-native-community/datetimepicker`
+* **Icons:** `Ionicons` & `MaterialCommunityIcons`
+* **API:** `fetch` (Consuming RESTful endpoints)
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-## Learn more
+## Installation
 
-To learn more about developing your project with Expo, look at the following resources:
+1.  **Clone the repository:**
+    ```bash
+    git clone [https://github.com/your-username/Aurelius.git](https://github.com/your-username/Aurelius.git)
+    cd Aurelius
+    ```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-## Join the community
+3.  **Run the app:**
+    ```bash
+    npx expo start
+    ```
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Built with ❤️ using React Native & Expo.**
